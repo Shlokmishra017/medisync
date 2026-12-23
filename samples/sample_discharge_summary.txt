@@ -1,0 +1,19 @@
+SYNTHETIC DISCHARGE SUMMARY — NOT A REAL PATIENT
+
+Patient: Alex Morgan (Synthetic)
+Date of Visit: 2026-12-10
+Provider: Dr. R. Patel, Internal Medicine
+
+DIAGNOSIS (non-actionable background):
+- Essential hypertension, controlled
+- Type 2 diabetes mellitus, stable
+
+DISCHARGE INSTRUCTIONS:
+1. Continue Metformin 500 mg PO twice daily with meals.
+2. Start Lisinopril 10 mg PO once daily in the morning.
+3. Obtain fasting lipid panel and HbA1c lab tests in 6 weeks (around 2027-01-21).
+4. Schedule a follow-up appointment with Dr. R. Patel on 2027-01-28 at 10:00 AM.
+5. Limit sodium intake to less than 2,000 mg per day and walk 30 minutes daily, 5 days per week.
+6. Monitor home blood pressure and log readings before the next visit.
+
+NOTE: If patient experiences persistent dizziness or swelling, contact the clinic promptly.

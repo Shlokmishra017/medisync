@@ -1,0 +1,24 @@
+# Environment & secrets
+.env
+.env.local
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.pytest_cache/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Local outputs / exports (do not commit patient data)
+exports/
+*.log
+.DS_Store
+Thumbs.db
